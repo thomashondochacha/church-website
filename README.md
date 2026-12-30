@@ -339,3 +339,8 @@ uploads/                  Dashboard image uploads (created at runtime, git-ignor
 - **Testimonies are not managed in the dashboard.** The site publishes a consent statement and routes stories through the contact form; publishing a testimony requires adding it deliberately.
 - **Kiswahili coverage** applies to the interface and validation messages. Church-entered content uses separate English and Kiswahili fields with fallback; incomplete translations fall back to the other language.
 - **Browser testing** covered page rendering, forms, filters, theme, language, lightbox, admin CRUD, auth and CSRF through DOM and network inspection. Pixel-perfect visual QA on physical devices should still be done before launch.
+---
+
+**Author:** Thomas Hondo Chacha — Software Engineer  
+**Website:** https://thomashondochacha.co.ke  
+**Email:** info@thomashondochacha.co.ke
